@@ -96,7 +96,10 @@ prevents your changes from being overwritten.
 <ol start="1">
 <li>Select your IMRs</li>
 </ol>
-![IMR Selected](resources/imesc_imr-selected.png)
+| ![Figure 1 Select IMR](resources/imesc_imr-selected.png) | 
+|:--:| 
+| *Figure 1: Select IMR* |
+
 <ul>
   <li>For this demo, select the following IMRs with default IMR Params:</li>
     <ul>
@@ -121,7 +124,10 @@ prevents your changes from being overwritten.
 <ol start="2">
 <li>Select your IMTs</li>
 </ol>
-![IMT Selected](resources/imesc_imt-selected.png)
+| ![Figure 2 Select IMT](resources/imesc_imt-selected.png) | 
+|:--:| 
+| *Figure 2: Select IMT* |
+
 <ul>
   <li>For this demo, select the following IMTs:</li>
     <ul>
@@ -143,7 +149,10 @@ prevents your changes from being overwritten.
 <ol start="3">
 <li>Select your Sites</li>
 </ol>
-![Sites Selected](resources/imesc_sites-selected.png)
+| ![Figure 3 Select Sites](resources/imesc_sites-selected.png) | 
+|:--:| 
+| *Figure 3: Select Sites* |
+
 <ul>
   <li>For this demo, select the following Sites with params:</li>
     <ul>
@@ -188,7 +197,10 @@ prevents your changes from being overwritten.
 <ol start="4">
 <li>Select your ERF</li>
 </ol>
-![ERF Selected](resources/imesc_erf-selected.png)
+| ![Figure 4 Select ERF](resources/imesc_erf-selected.png) | 
+|:--:| 
+| *Figure 4: Select ERF* |
+
 <ul>
   <li>For this demo, select the "Mean UCERF3" Eqk Rup Forecast.</li>
   <li>On the right side of the current pane (Sites/ERF) you should see "Set Forecast".</li>
@@ -202,7 +214,10 @@ prevents your changes from being overwritten.
 <ol start="5">
 <li>Optional: Select your Site Data Providers</li>
 </ol>
-![Site Data Providers](resources/imesc_site-data-providers.png)
+| ![Figure 5 Select Site Data Providers](resources/imesc_site-data-providers.png) | 
+|:--:| 
+| *Figure 5: Select Site Data Providers* |
+
 <ul>
   <li>For this demo, you do not need to manually set Site Data Providers.</li>
   <li>Navigate to the "Site Data Providers" tab at the top of the application.</li>
@@ -227,7 +242,10 @@ prevents your changes from being overwritten.
 <ol start="6">
 <li>Compute Results</li>
 </ol>
-![Calculating](resources/imesc_calculating.png)
+| ![Figure 6 Calculating](resources/imesc_calculating.png) | 
+|:--:| 
+| *Figure 6: Calculating* |
+
 <ul>
   <li>For this demo, write with "OpenSHA Format Writer". Takes roughly 1 min.</li>
   <li>At the bottom of the application, there is a drop-down menu with two options:</li>
@@ -244,7 +262,10 @@ prevents your changes from being overwritten.
 <ol start="7">
 <li>View Results</li>
 </ol>
-![Expected Output Files](resources/imesc_expected-output-files.png)
+| ![Figure 7 Expected Output Files](resources/imesc_expected-output-files.png) | 
+|:--:| 
+| *Figure 7: Expected Output Files* |
+
 <ul>
   <li>Navigate to the output directory you specified and you should see
     several output files.</li>
