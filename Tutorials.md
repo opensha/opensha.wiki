@@ -93,8 +93,9 @@ The IM Event Set Calculator GUI application consists of three navigation tabs
 You can switch through these panes in any order, but using these in sequence
 prevents your changes from being overwritten.
 
-<ol>
+<ol start="1">
 <li>Select your IMRs</li>
+</ol>
 ![IMR Selected](resources/imesc_imr-selected.png)
 <ul>
   <li>For this demo, select the following IMRs with default IMR Params:</li>
@@ -116,8 +117,10 @@ prevents your changes from being overwritten.
     allow for the selection of IMTs. If this happens, you can remove IMRs with
     the "Remove" button.</li>
 </ul>
-     
+
+<ol start="2">
 <li>Select your IMTs</li>
+</ol>
 ![IMT Selected](resources/imesc_imt-selected.png)
 <ul>
   <li>For this demo, select the following IMTs:</li>
@@ -137,7 +140,9 @@ prevents your changes from being overwritten.
     warning and confirmation if they would like to proceed with IMR removal.</li>
 </ul>
 
+<ol start="3">
 <li>Select your Sites</li>
+</ol>
 ![Sites Selected](resources/imesc_sites-selected.png)
 <ul>
   <li>For this demo, select the following Sites with params:</li>
@@ -180,7 +185,9 @@ prevents your changes from being overwritten.
     </ul>
 </ul>
 
+<ol start="4">
 <li>Select your ERF</li>
+</ol>
 ![ERF Selected](resources/imesc_erf-selected.png)
 <ul>
   <li>For this demo, select the "Mean UCERF3" Eqk Rup Forecast.</li>
@@ -192,7 +199,9 @@ prevents your changes from being overwritten.
     the scroll-wheel on the right to set all parameters as desired.</li>
 </ul>
 
+<ol start="5">
 <li>Optional: Select your Site Data Providers</li>
+</ol>
 ![Site Data Providers](resources/imesc_site-data-providers.png)
 <ul>
   <li>For this demo, you do not need to manually set Site Data Providers.</li>
@@ -215,7 +224,9 @@ prevents your changes from being overwritten.
     "Help" button inside the "Site Data Providers" panel.</li>
 </ul>
 
+<ol start="6">
 <li>Compute Results</li>
+</ol>
 ![Calculating](resources/imesc_calculating.png)
 <ul>
   <li>For this demo, write with "OpenSHA Format Writer". Takes roughly 1 min.</li>
@@ -230,14 +241,16 @@ prevents your changes from being overwritten.
     will indiciate the status of the calculation as either "Calculating" or "Done".</li>
 </ul>
 
+<ol start="7">
 <li>View Results</li>
+</ol>
 ![Expected Output Files](resources/imesc_expected-output-files.png)
 <ul>
   <li>Navigate to the output directory you specified and you should see
     several output files.</li>
   <li>For our demo, compare your outputs against the files found at `demo-imesc-outputs/`.</li>
 </ul>
-</ol>
+
 
 ## Attenuation Relationship Plotter
 
