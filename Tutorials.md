@@ -96,6 +96,7 @@ prevents your changes from being overwritten.
 <ol start="1">
 <li>Select your IMRs</li>
 </ol>
+
 | ![Figure 1 Select IMR](resources/imesc_imr-selected.png) | 
 |:--:| 
 | *Figure 1: Select IMR* |
@@ -124,6 +125,7 @@ prevents your changes from being overwritten.
 <ol start="2">
 <li>Select your IMTs</li>
 </ol>
+
 | ![Figure 2 Select IMT](resources/imesc_imt-selected.png) | 
 |:--:| 
 | *Figure 2: Select IMT* |
@@ -149,6 +151,7 @@ prevents your changes from being overwritten.
 <ol start="3">
 <li>Select your Sites</li>
 </ol>
+
 | ![Figure 3 Select Sites](resources/imesc_sites-selected.png) | 
 |:--:| 
 | *Figure 3: Select Sites* |
@@ -197,6 +200,7 @@ prevents your changes from being overwritten.
 <ol start="4">
 <li>Select your ERF</li>
 </ol>
+
 | ![Figure 4 Select ERF](resources/imesc_erf-selected.png) | 
 |:--:| 
 | *Figure 4: Select ERF* |
@@ -214,6 +218,7 @@ prevents your changes from being overwritten.
 <ol start="5">
 <li>Optional: Select your Site Data Providers</li>
 </ol>
+
 | ![Figure 5 Select Site Data Providers](resources/imesc_site-data-providers.png) | 
 |:--:| 
 | *Figure 5: Select Site Data Providers* |
@@ -242,6 +247,7 @@ prevents your changes from being overwritten.
 <ol start="6">
 <li>Compute Results</li>
 </ol>
+
 | ![Figure 6 Calculating](resources/imesc_calculating.png) | 
 |:--:| 
 | *Figure 6: Calculating* |
@@ -262,6 +268,7 @@ prevents your changes from being overwritten.
 <ol start="7">
 <li>View Results</li>
 </ol>
+
 | ![Figure 7 Expected Output Files](resources/imesc_expected-output-files.png) | 
 |:--:| 
 | *Figure 7: Expected Output Files* |
