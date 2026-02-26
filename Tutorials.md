@@ -82,6 +82,138 @@ The window you now see represents the screenshot shown in Figure 1.
 |:--:| 
 | *Figure 3: NSHM23-WUS ERF plotted over different time spans* |
 
+## IM EventSet Calculator GUI
+Brief tutorial on usage of IMEventSetCalculatorGUI.
+
+The IM Event Set Calculator GUI application consists of three navigation tabs
+  * IMRs/IMTs (First pane, you should be here initially)
+  * Sites/ERFs
+  * Site Data Providers
+
+You can switch through these panes in any order, but using these in sequence
+prevents your changes from being overwritten.
+
+1. Select your IMRs
+![IMR Selected](resources/imesc_imr-selected.png)
+  * For this demo, select the following IMRs with default IMR Params:
+    * Abrahamson & Silva (1997)
+    * Campbell & Bozorgnia (2008)
+    * Chiou & Youngs (2008)
+  * You should first navigate to the drop-down menu under "Set IMR" on the
+    left-side of the first pane.
+  * After clicking on your desired IMR, navigate directly below to "IMR
+    Params" and set as desired.
+  * After satisfied, click "Add" above "Set IMR" to add the selected IMR to
+    the set of "Selected IMR(s)".
+  * Repeat until all desired IMRs have been selected. No other changes
+    throughout this application should impact your selected IMRs or IMR
+    parameters.
+  * Note that it's possible that the combination of selected IMRs does not
+    allow for the selection of IMTs. If this happens, you can remove IMRs with
+    the "Remove" button.
+     
+2. Select your IMTs
+![IMT Selected](resources/imesc_imt-selected.png)
+  * For this demo, select the following IMTs:
+    * PGA
+    * SA 1.0
+    * SA 2.0
+  * On the right side of the page you should see "Set IMT". The same process
+    applies here to select your desired IMTs. IMTs available for selection are
+    determined by selected IMRs.
+  * Click "Add" above "Set IMT" for each desired IMT until satisfied.
+  * Note that for the "SA" IMT, you can add this multiple times if you vary
+    the SA Period. SA Periods available also vary depending on selected IMRs.
+  * You can add more IMRs, but removing selected IMRs may result in selected
+    IMTs to be invalidated. Attempting to do so will prompt the user with a
+    warning and confirmation if they would like to proceed with IMR removal.
+
+3. Select your Sites
+![Sites Selected](resources/imesc_sites-selected.png)
+  * For this demo, select the following Sites with params:
+    * (34.0,-110.5): {AS Site Type:Deep Soil; Vs30:760.0; Depth 2.5 km/sec:1.0; Vs30 Type:Inferred; Depth 1.0 km/sec:100.0}
+    * (35.0,-118.0): Set Params from Web Services {AS Site Type:Rock/Shallow-Soil; Vs30:710.1; Depth 2.5 km/sec:0.0; Vs30 Type:Inferred; Depth 1.0 km/sec:0.0}
+    * (34.0,-118.0): {AS Site Type:Deep-Soil; Vs30:260.0; Depth 2.5 km/sec:0.0; Vs30 Type:Measured; Depth 1.0 km/sec:100.0}
+  * Select the "Sites/ERFs" tab at the top of the application window.
+  * On the left side of the new pane, select the "Add Site" button.
+  * A popup window should appear called "Add Site".
+  * Enter desired latitude and longitude coordinates for this site.
+  * There should also be a list of Site Params you can set. They are populated
+    with default values. Change these values as desired.
+  * You can also retrieve values from Site Data Providers (internet required)
+  * By default, all Site Data Providers are enabled. To change the selected
+    providers, see Step 5, "Optional: Select your Site Data Providers"
+  * After satisfied with the site configuration, click "OK" to close the pop-up
+    window and add the site to our list of Sites.
+  * You can continue to add sites by clicking "Add Site" again. You must use a
+    unique set of coordinates for each site, otherwise the pop-up will not close
+    when clicking "OK".
+  * You can edit any site by selecting it from the "Sites" list and then
+    clicking "Edit Site".
+  * Select any site or a collection of sites by holding shift and click
+    "Remove Site" to remove the selected site(s).
+  * Note that the available site data parameters are generated from the selected
+    IMRs. Adding new IMRs means existing sites won't have all eligible params
+    configured. You can edit each site individually to see any new parameters.
+  * Removing IMRs may also result in the removal of site data parameters from
+    existing sites. A warning will appear when doing so. This practice is
+    strongly discouraged.
+  * Alternatively, you can import sites from a file (See `demo-imesc-inputs`)
+    * Select "Import Sites From File"
+    * Select site data type, "Vs30", and click "Add Site Data Column".
+    * Repeat for "Depth to Vs = 1.0 km/sec" and "Depth to Vs = 2.5km/sec"
+    * Click "Browse" and find the file at `demo-imesc-inputs/sites-data.txt`
+    * Navigate into each imported site and set other parameters manually as needed
+  
+
+4. Select your ERF
+![ERF Selected](resources/imesc_erf-selected.png)
+  * For this demo, select the "Mean UCERF3" Eqk Rup Forecast.
+  * On the right side of the current pane (Sites/ERF) you should see "Set Forecast".
+  * Click on the drop-down menu for "Eqk Rup Forecast" and select the desired ERF.
+  * You may have to wait for the selected ERF to download if not already cached.
+  * Some ERFs may defer data retrieval until computation.
+  * ERF Parameters will populate below and can be selected. You may need to use
+    the scroll-wheel on the right to set all parameters as desired.
+
+5. Optional: Select your Site Data Providers
+![Site Data Providers](resources/imesc_site-data-providers.png)
+  * For this demo, you do not need to manually set Site Data Providers.
+  * Navigate to the "Site Data Providers" tab at the top of the application.
+  * Select desired providers and click "Enable" or "Disable" to toggle.
+  * After setting providers, navigate back to "Sites/ERF" and add/edit sites
+    and click "Set Params from Web Services" to use the new providers.
+  * These selected Site Data Providers can be configured differently for each
+    site by repeating this process, or the same providers can be used. 
+  * Note that any site values previously set with "Set Params from Web
+    Services" will only consider which Site Data Providers were enabled at that
+    time for that site.
+  * The state of selected Site Data Providers at execution
+    time does not impact the computation, as retrieval only occurs when users
+    explicitly click the "Set Params from Web Services" button.
+  * For any individual provider inside the "Site Data Providers" panel, the
+    applicable regions are specified in the paragraph at the bottom. Consider
+    these regions to see if a site could be affected by the provider.
+  * Learn more about toggling and shifting provider priorities by clicking the
+    "Help" button inside the "Site Data Providers" panel.
+
+6. Compute Results
+![Calculating](resources/imesc_calculating.png)
+  * For this demo, write with "OpenSHA Format Writer". Takes roughly 1 min.
+  * At the bottom of the application, there is a drop-down menu with two options
+    * OpenSHA Format Writer"
+    * HAZ01 Format Writer"
+  * Choose your desired output format and click "Compute".
+  * A pop-up window will appear asking where you want to write these results.
+  * After selecting an output directory, the pop-up will close and a progress bar
+    will indiciate the status of the calculation as either "Calculating" or "Done".
+
+7. View Results
+![Expected Output Files](resources/imesc_expected-output-files.png)
+  * Navigate to the output directory you specified and you should see
+    several output files.
+  * For our demo, compare your outputs against the files found at `demo-imesc-outputs/`.
+
 
 ## Attenuation Relationship Plotter
 
