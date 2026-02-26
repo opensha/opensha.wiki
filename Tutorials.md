@@ -276,7 +276,7 @@ prevents your changes from being overwritten.
 <ul>
   <li>Navigate to the output directory you specified and you should see
     several output files.</li>
-  <li>For our demo, compare your outputs against the files found at <a href="/docs/demo-imesc-outputs.zip>demo-imesc-outputs.zip</a>.</li>
+  <li>For our demo, compare your outputs against the files found at <a href="/docs/demo-imesc-outputs.zip">demo-imesc-outputs.zip</a>.</li>
 </ul>
 
 
