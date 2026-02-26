@@ -44,7 +44,7 @@ Note that there is an active bug (<a href="https://github.com/opensha/opensha/is
 </ol>
 The window you now see represents the screenshot shown in Figure 1.
 
-| ![Figure 1](resources/Figure_1.png) | 
+| ![Figure 1](resources/Figure_01.png) | 
 |:--:| 
 | *Figure 1: Plots with all scaling relationships for the UCERF3 Epistemic List ERF* |
 
@@ -62,7 +62,7 @@ The window you now see represents the screenshot shown in Figure 1.
 <li>Increase the size of the lines to 2.0 (by clicking "Plot Prefs"). Change the axis range (by clicking "Set Axis") such that "Min X" = 0.01, "Max X" = 0.2, and "Min Y" = 0.5. You have now reproduced Figure 2. Note that you can save a png version of the image by selecting the "Save" option in the "File" menu at the upper left corner of the application or by clicking on the save icon symbol at the top left of the application</li>
 </ol>
 
-| ![Figure 2](resources/Figure_2.png) | 
+| ![Figure 2](resources/Figure_02.png) | 
 |:--:| 
 | *Figure 2: NSHM23-WUS ERF plotted with different IMRs* |
 
@@ -78,7 +78,7 @@ The window you now see represents the screenshot shown in Figure 1.
 <li>After increasing the size of the lines to 2.0, except the black line to set to 4.0 (by clicking "Plot Prefs"), and changing the axis range (by clicking "Set Axis") like in step (10), you have now reproduced Figure 3</li>
 </ol>
 
-| ![Figure 3](resources/Figure_3.png) | 
+| ![Figure 3](resources/Figure_03.png) | 
 |:--:| 
 | *Figure 3: NSHM23-WUS ERF plotted over different time spans* |
 
@@ -97,9 +97,9 @@ prevents your changes from being overwritten.
 <li>Select your IMRs</li>
 </ol>
 
-| ![Figure 1 Select IMR](resources/imesc_imr-selected.png) | 
+| ![Figure 4](resources/Figure_04.png) | 
 |:--:| 
-| *Figure 1: Select IMR* |
+| *Figure 4: Select IMR* |
 
 <ul>
   <li>For this demo, select the following IMRs with default IMR Params:</li>
@@ -126,9 +126,9 @@ prevents your changes from being overwritten.
 <li>Select your IMTs</li>
 </ol>
 
-| ![Figure 2 Select IMT](resources/imesc_imt-selected.png) | 
+| ![Figure 5](resources/Figure_05.png) | 
 |:--:| 
-| *Figure 2: Select IMT* |
+| *Figure 5: Select IMT* |
 
 <ul>
   <li>For this demo, select the following IMTs:</li>
@@ -152,9 +152,9 @@ prevents your changes from being overwritten.
 <li>Select your Sites</li>
 </ol>
 
-| ![Figure 3 Select Sites](resources/imesc_sites-selected.png) | 
+| ![Figure 6](resources/Figure_06.png) | 
 |:--:| 
-| *Figure 3: Select Sites* |
+| *Figure 6: Select Sites* |
 
 <ul>
   <li>For this demo, select the following Sites with params:</li>
@@ -201,9 +201,9 @@ prevents your changes from being overwritten.
 <li>Select your ERF</li>
 </ol>
 
-| ![Figure 4 Select ERF](resources/imesc_erf-selected.png) | 
+| ![Figure 7](resources/Figure_07.png) | 
 |:--:| 
-| *Figure 4: Select ERF* |
+| *Figure 7: Select ERF* |
 
 <ul>
   <li>For this demo, select the "Mean UCERF3" Eqk Rup Forecast.</li>
@@ -219,9 +219,9 @@ prevents your changes from being overwritten.
 <li>Optional: Select your Site Data Providers</li>
 </ol>
 
-| ![Figure 5 Select Site Data Providers](resources/imesc_site-data-providers.png) | 
+| ![Figure 8](resources/Figure_08.png) | 
 |:--:| 
-| *Figure 5: Select Site Data Providers* |
+| *Figure 8: Select Site Data Providers* |
 
 <ul>
   <li>For this demo, you do not need to manually set Site Data Providers.</li>
@@ -248,9 +248,9 @@ prevents your changes from being overwritten.
 <li>Compute Results</li>
 </ol>
 
-| ![Figure 6 Calculating](resources/imesc_calculating.png) | 
+| ![Figure 9](resources/Figure_09.png) | 
 |:--:| 
-| *Figure 6: Calculating* |
+| *Figure 9: Calculating* |
 
 <ul>
   <li>For this demo, write with "OpenSHA Format Writer". Takes roughly 1 min.</li>
@@ -269,9 +269,9 @@ prevents your changes from being overwritten.
 <li>View Results</li>
 </ol>
 
-| ![Figure 7 Expected Output Files](resources/imesc_expected-output-files.png) | 
+| ![Figure 10](resources/Figure_10.png) | 
 |:--:| 
-| *Figure 7: Expected Output Files* |
+| *Figure 10: Expected Output Files* |
 
 <ul>
   <li>Navigate to the output directory you specified and you should see
