@@ -14,7 +14,7 @@ Field, E.H., T.H. Jordan, and C.A. Cornell (2003), OpenSHA: A Developing Communi
 
 If you encounter an issue with our applications, please submit a [ticket here](https://github.com/opensha/opensha/issues).
 
-Some features (e.g., ShakeMap, Disaggregation, site data web services) require an internet connection; make sure that your firewall allows connections to ports `80` and `8080` on `opensha.usc.edu`. We run an automated test every 6 hours to ensure that our server is up and working, current results of that test can be seen below. If the badge below says "failing" then we have already been notified and will correct the issue as soon as possible, in which case please try again later.
+Some features (e.g., ShakeMap, Disaggregation, site data web services) require an internet connection; make sure that your firewall allows connections to port `443` on `data.opensha.org`. Allow connections to ports `80` and `8080` for older versions. We run an automated test every 6 hours to ensure that our server is up and working, current results of that test can be seen below. If the badge below says "failing" then we have already been notified and will correct the issue as soon as possible, in which case please try again later.
 
 ![Server Status](https://github.com/opensha/opensha/actions/workflows/operational_tests.yml/badge.svg)
 
