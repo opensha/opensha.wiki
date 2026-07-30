@@ -42,6 +42,47 @@ If you see any error messages related to "OutOfMemoryException" or java "heap si
 
 `java -Xmx4G -jar HazardCurveGUI-26.1.0.jar`
 
+## Updating applications
+
+All OpenSHA Java applications are available to download from the GitHub releases page. As new software releases are announced, the latest versions of OpenSHA applications can be downloaded bringing important updates for security, performance, bug fixes and new features. See our [mailing list](/Home#mail-list) for announcements.
+All applications after v26.8.0 will prompt the user to update as new stable releases are available.
+
+| ![OpenSHA Application Update Prompt](resources/opensha-update-prompt.png) | 
+|:--:| 
+| *OpenSHA Application Update Prompt* |
+
+
+<table style="width:100%">
+  <tr>
+    <th style="width: 40%">"Update and restart now"</th>
+    <td>Downloads the latest available stable version of the OpenSHA Application JAR to the same location as the currently running application. After the download is complete, the new application will launch and you will be prompted if you want to delete any old versions of this application found in the current directory. You may choose to keep multiple versions of OpenSHA installed, but keep in mind older releases will eventually stop receiving support and web services may break.</td>
+  </tr>
+  <tr>
+    <th style="width: 40%">"Remind me later"</th>
+    <td>This option will defer prompts to update this specific application by 7 days.</td>
+  </tr>
+  <tr>
+    <th style="width: 40%">"Skip this version"</th>
+    <td>If a version is skipped, you will no longer be prompted to update this specific application until the next stable release comes. There is a new stable release 1-2x per year.</td>
+  </tr>
+</table>
+
+
+Prompts to update OpenSHA applications and cleanup outdated files can be disabled for all applications for all future software releases by creating the following config file.
+
+| macOS / Linux | Windows (CMD) |
+| `$HOME/.opensha/config.json` | `%USERPROFILE%\.opensha\config.json` |
+
+```bash
+
+{
+  "disableUpdatePrompts": false
+}
+
+```
+
+If you ever want to reenable update prompts again, you can simply delete the config file or toggle `disableUpdatePrompts` to `true`.
+
 ## Application Descriptions
 
 ### Attenuation Relationship Plotter
