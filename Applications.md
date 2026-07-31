@@ -83,6 +83,15 @@ Prompts to update OpenSHA applications and cleanup outdated files can be disable
 
 If you ever want to reenable update prompts again, you can simply delete the config file or toggle `disableUpdatePrompts` to `true`.
 
+If you are not seeing update prompts and expect to see one, confirm that all of the following conditions are true.
+* You are running a stable (not beta/alpha) release of an OpenSHA application
+* There is a newer stable release available for download on the OpenSHA GitHub releases page
+* You have a stable internet connection and are able to download the release
+* You have file permissions to download the new file
+* You have not globally disabled update prompts in the `.opensha/config.json` file
+* You have not previously defered updates for this application in the past 7 days
+* You have not skipped the current release for this application
+
 ## Application Descriptions
 
 ### Attenuation Relationship Plotter
