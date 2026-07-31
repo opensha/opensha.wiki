@@ -34,13 +34,13 @@ First download the jar file[s] of interest [from the latest release](https://git
 
 `java -jar /path/to/jarFile.jar`
 
-For example, if I'm in a directory containing `HazardCurveGUI-26.1.0.jar` and want to run it:
+For example, if I'm in a directory containing `HazardCurveGUI-26.8.0.jar` and want to run it:
 
-`java -jar HazardCurveGUI-26.1.0.jar`
+`java -jar HazardCurveGUI-26.8.0.jar`
 
 If you see any error messages related to "OutOfMemoryException" or java "heap size", **or the app stalls when loading a large model (e.g., UCERF3)**, you'll need to allocate more memory to java. You can do this most easily with the `-Xmx` argument, or search for ['increase java heap space'](https://www.google.com/search?q=increase+java+heap+space) for more information and alternative methods. For example, to run with 4 GB of memory:
 
-`java -Xmx4G -jar HazardCurveGUI-26.1.0.jar`
+`java -Xmx4G -jar HazardCurveGUI-26.8.0.jar`
 
 ## Updating applications
 
